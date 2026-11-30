@@ -96,3 +96,6 @@ iOSInjectionProject/
 .swiftpm/xcode/package.xcworkspace/contents.xcworkspacedata
 .netrc
 
+
+# Local secrets loaded by the example fastlane (Dotenv .env.secrets)
+.env*
